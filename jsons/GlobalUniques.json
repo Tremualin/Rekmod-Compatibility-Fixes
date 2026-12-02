@@ -1,0 +1,6 @@
+{
+    "name": "Reform Council", 
+    "uniques": [
+		"May buy [Implement Reforms] buildings for [2400] [Faith] [Holy] at an increasing price ([2400]) <if [Motivated Beliefs] is enabled> <after adopting [Reformation]>",
+	]
+}

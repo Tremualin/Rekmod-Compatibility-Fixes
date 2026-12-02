@@ -1,0 +1,26 @@
+[
+    {
+        "name": "Vihara",
+        "faith": 1,
+        "happiness": 1,
+        "specialistSlots": {"Merchant": 1},
+        "uniques": [
+            "Unbuildable <hidden from users>","Unsellable <hidden from users>",
+            "[+15]% [Gold] [in this city]",
+            "Can be purchased for [150] [Faith] [in all cities] <hidden from users>",
+            "Only available <when religion is enabled> <hidden from users>",
+            "Only available <in cities with a [Viharas] religion> <hidden from users>"
+        ]
+    },
+    {
+        "name": "Implement Reforms",
+        "cost": 0,
+        "uniques": [
+            "Comment [Gain a [Reformation] belief]",
+            "Unbuildable <hidden from users>",
+            "Only available <when religion is enabled> <if [Motivated Beliefs] is enabled> <hidden from users>",
+            "Triggers a [Reformation] event <hidden from users>",
+            "Remove [Implement Reforms] [in this city] <hidden from users>",
+        ]
+    },
+]
